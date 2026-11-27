@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Coworkflow 3D</title>
+<meta name="description" content="Paisaje de aprendizaje y biblioteca de modelos 3D para Realidad Aumentada del Laboratorio 3D – Coworkflow.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Coworkflow 3D, inicio">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 3 26 9v12l-11 6-11-6V9z" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/><path d="M15 15 26 9M15 15v12M15 15 4 9" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/></svg>
+      <span><b>Coworkflow 3D</b><small>Laboratorio 3D – Coworkflow · EACV · UNA</small></span>
+    </a>
+    <span class="proto">Prototipo · datos de ejemplo</span>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#inicio">Inicio</a><a href="#paisaje">Paisaje</a><a href="#biblioteca">Biblioteca</a><a href="#ranking">Ranking</a><a href="#publicar">Publicar</a><a href="#pantalla">Pantalla</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap" tabindex="-1"></main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Prototipo de la propuesta didáctica del trabajo final de graduación sobre el Laboratorio 3D – Coworkflow. No ha sido aplicado ni validado con personas usuarias. Los modelos y las fichas son ejemplos ficticios.</p>
+    <p><span id="estadoVotos"></span> Tu avance en el paisaje se guarda solo en este navegador.</p>
+    <p>Visor 3D: model-viewer (Google). Código QR: generador de Kazuhiko Arase, licencia MIT.</p>
+  </div>
+</footer>
+
+<script src="qr.js"></script>
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
